@@ -1,6 +1,6 @@
 Source : http://www.thomsonistes.org/doc2/general/basasm/chap5.pdf pp263;264;299
 
-**Newline character sequence** : `0x0a`
+**Newline character sequence** : `0x0d`
 
 ![image](https://user-images.githubusercontent.com/5870528/194769421-aa3ad713-fc8a-4301-acdc-505bf5e788b7.png)
 
